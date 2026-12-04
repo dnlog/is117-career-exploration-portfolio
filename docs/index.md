@@ -40,3 +40,8 @@ In the New York sample, the work clusters around applied AI and agents, shared A
 Use the [role map](/roles) to explore job families, the [posting examples](/postings) to see employer requirements, and the [method and source notes](/method) to judge how much confidence to place in a finding.
 
 > **Scope note:** This is a dated research snapshot, not career-placement or hiring advice. Employer pages are the source of truth for live availability and qualifications.
+
+
+## Portfolio A/B
+
+The related portfolio layouts, résumé draft, and uncoached review checklist are available at [Portfolio Build A/B](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/build-ab.html). The published link works after GitHub Pages is enabled in the repository settings.

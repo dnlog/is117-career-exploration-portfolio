@@ -16,3 +16,15 @@ npm run docs:dev
 ## Publish
 
 GitHub Actions builds and deploys the site from `main`. In repository Settings → Pages, choose **GitHub Actions** as the build and deployment source if it is not selected automatically.
+
+
+## Personal portfolio layouts
+
+The same repository also hosts a separate personal portfolio section:
+
+- [Build A/B review page](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/build-ab.html)
+- [Build A](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/index.html)
+- [Build B](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/build-b.html)
+- [Résumé draft](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/resume.html)
+
+The portfolio section preserves the AI-career research pages and uses the VitePress Pages workflow. Enable GitHub Actions under repository Settings → Pages before expecting the pages to be live.

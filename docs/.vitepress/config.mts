@@ -11,7 +11,8 @@ export default defineConfig({
       { text: 'Role map', link: '/roles' },
       { text: 'Live examples', link: '/postings' },
       { text: 'What the data says', link: '/outlook' },
-      { text: 'Method', link: '/method' }
+      { text: 'Method', link: '/method' },
+      { text: 'Portfolio A/B', link: '/portfolio' }
     ],
     sidebar: [
       {
@@ -21,7 +22,8 @@ export default defineConfig({
           { text: 'Role map', link: '/roles' },
           { text: 'Employer postings', link: '/postings' },
           { text: 'Employment outlook', link: '/outlook' },
-          { text: 'Sources & method', link: '/method' }
+          { text: 'Sources & method', link: '/method' },
+          { text: 'Portfolio A/B', link: '/portfolio' }
         ]
       }
     ],
