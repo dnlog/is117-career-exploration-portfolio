@@ -12,6 +12,7 @@ export default defineConfig({
       { text: 'Live examples', link: '/postings' },
       { text: 'What the data says', link: '/outlook' },
       { text: 'Method', link: '/method' },
+      { text: 'Portfolio plan', link: '/plan' },
       { text: 'Portfolio A/B', link: '/portfolio' }
     ],
     sidebar: [
