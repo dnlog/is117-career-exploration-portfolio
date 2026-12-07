@@ -10,7 +10,7 @@ This personal portfolio section is part of the same Pages site as the AI careers
 
 ## Before the peer check
 
-The page tells a classmate how to find both projects, the student’s contribution, the résumé, GitHub profile, and project code without coaching. Classmate results remain marked as pending until the check happens. The LinkedIn URL also needs the owner to confirm the correct profile before sharing; the name search returned multiple people.
+The page tells a classmate how to find both projects, the student’s contribution, the résumé, GitHub profile, and project code without coaching. Classmate results remain marked as pending until the check happens. The LinkedIn profile link has been added to both layouts and the résumé. During the peer check, confirm it opens the correct profile.
 
 ## Projects and setup
 
