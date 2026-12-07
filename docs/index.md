@@ -42,6 +42,6 @@ Use the [role map](/roles) to explore job families, the [posting examples](/post
 > **Scope note:** This is a dated research snapshot, not career-placement or hiring advice. Employer pages are the source of truth for live availability and qualifications.
 
 
-## Portfolio A/B
+## Portfolio planning and layouts
 
-The related portfolio layouts, résumé draft, and uncoached review checklist are available at [Portfolio Build A/B](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/build-ab.html). The published link works after GitHub Pages is enabled in the repository settings.
+The portfolio plan, including its audience, layout choice, user stories, and checks, is available at [Portfolio Plan](/plan). The related layouts, résumé draft, and classmate review route are at [Portfolio Build A/B](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/build-ab.html).
