@@ -2,7 +2,9 @@
 
 This personal portfolio section is part of the same Pages site as the AI careers research. It has two layouts with the same projects, contribution notes, and résumé draft.
 
-**Direct Build A/B link:** [Open the A/B review page](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/build-ab.html)
+**Direct Improve link:** [Open the Improve record](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/improve.html)
+
+- [Build A/B review page](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/build-ab.html)
 
 - [Build A: editorial layout](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/index.html)
 - [Build B: project-index layout](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/build-b.html)
