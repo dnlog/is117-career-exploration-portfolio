@@ -91,3 +91,44 @@ code { overflow-wrap: anywhere; }
   .layout-b .b-hero, .layout-b .b-about, .layout-b .b-resume, .ab-grid { grid-template-columns: 1fr; }
   .b-case-top { flex-direction: column; }
 }
+
+/* Résumé hierarchy and scannable supporting details */
+.resume section { padding: 1.55rem 0 1.3rem; }
+.resume section > h2 {
+  margin: 0 0 .8rem;
+  color: var(--accent);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
+.resume article { padding: .75rem 0 .9rem; }
+.resume article + article { border-top: 1px solid #edf0ee; }
+.resume article h3 {
+  margin: 0 0 .25rem;
+  color: var(--ink);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -.01em;
+}
+.resume .resume-location { color: var(--muted); font-size: .9rem; font-weight: 500; }
+.resume article p,
+.resume li {
+  color: var(--muted);
+  font-size: .95rem;
+  line-height: 1.55;
+}
+.resume article p { margin: .25rem 0 .55rem; }
+.resume .resume-meta { color: var(--ink); font-size: .92rem; }
+.resume ul { margin: .45rem 0 .65rem; padding-left: 1.3rem; }
+.resume li { margin: .28rem 0; padding-left: .12rem; }
+.resume li::marker { color: var(--accent); }
+.resume .resume-links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: .65rem; }
+.resume .resume-links a { font-weight: 600; }
+@media (max-width: 560px) {
+  .resume section { padding: 1.2rem 0 1rem; }
+  .resume section > h2 { font-size: 1.18rem; }
+  .resume article h3 { font-size: 1rem; }
+}
