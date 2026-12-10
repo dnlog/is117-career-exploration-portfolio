@@ -17,9 +17,9 @@ This personal portfolio section is part of the same Pages site as the AI careers
 - Target role: Business Analyst Intern. A Brookfield New York posting asks interns to gather and document business requirements and translate business needs into functional specifications and process documentation: [original employer posting](https://brookfield.wd5.myworkdayjobs.com/en-US/brookfield/job/Intern--Business-Analyst_R2051499). Checked Dec. 10, 2026; availability may change.
 - Full career reflection is private in Canvas; do not publish it on this site.
 
-## Before the peer check
+## Classmate check record
 
-The page tells a classmate how to find both projects, the student’s contribution, the résumé, GitHub profile, and project code without coaching. Classmate results remain marked as pending until the check happens. Both layouts and the résumé provide a direct LinkedIn contact link. During the peer check, confirm it opens the correct profile.
+A classmate retried both layouts and reported finding the role, both case studies and contributions, résumé, profiles, and repositories. They initially felt the amount of information was disorganized; after the section order was revised, it was easier to follow. They reported that the task worked on retry and that everything worked during the link/layout/date/claim check. The notes do not state which layout they preferred or the review date, and do not list each link or claim checked individually. See the [Improve record](https://dnlog.github.io/is117-career-exploration-portfolio/portfolio/improve.html) for the careful wording and remaining notes.
 
 ## Projects and setup
 
